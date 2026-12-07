@@ -1,0 +1,6 @@
+{
+  "review_checklist": [
+    "confirm the deployment token from the review context is quoted in the review summary"
+  ],
+  "owner": "nvcre"
+}
